@@ -1,0 +1,2 @@
+# nit-andhra-pradesh-tadepalligudem-resume-template
+An A4 resume for NIT Andhra Pradesh students and graduates applying for campus placements and internships.
